@@ -1,0 +1,41 @@
+/usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'طلب غير موثوق'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 400: 'أسلوب توزيع الاتصالات غير معروف'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 409: 'توجد إعدادات WAN قيد التطبيق؛ أكدها أو انتظر الرجوع التلقائي قبل تعديل إعدادات أخرى'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/usr/lib/python3.14/unittest/mock.py:2259: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x79677a7bfb50>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 400: 'Bad Request'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/tests/test_portal_auth.py:36: ResourceWarning: unclosed file <_io.BufferedReader name='/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/portal/index.html'>
+  importlib.reload(auth);self.assertEqual(self.req('/api/admin/session').json['username'],'admin');self.assertIn(b'licenseSearch',self.req('/').data)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/tests/test_portal_auth.py:24: ResourceWarning: unclosed file <_io.BufferedReader name='/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/portal/login.html'>
+  for path in ('/login','/login.js','/portal.css'):self.assertEqual(self.req(path).status_code,200)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/tests/test_portal_auth.py:24: ResourceWarning: unclosed file <_io.BufferedReader name='/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/portal/login.js'>
+  for path in ('/login','/login.js','/portal.css'):self.assertEqual(self.req(path).status_code,200)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/tests/test_portal_auth.py:24: ResourceWarning: unclosed file <_io.BufferedReader name='/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/portal/portal.css'>
+  for path in ('/login','/login.js','/portal.css'):self.assertEqual(self.req(path).status_code,200)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/tests/test_portal_auth.py:26: ResourceWarning: unclosed file <_io.BufferedReader name='/mnt/c/Users/autro/OneDrive/Desktop/LOAD/TARS-LOADBALANCE/portal/login.html'>
+  response=self.req(path);self.assertEqual(response.status_code,401,path);self.assertNotIn('WWW-Authenticate',response.headers)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 401: 'Unauthorized'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 410: 'Gone'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+Confirmed device power action scheduled: reboot
+Confirmed device power action scheduled: reboot
+Confirmed device power action scheduled: shutdown
+----------------------------------------------------------------------
+Ran 412 tests in 76.856s
+
+OK (skipped=47)

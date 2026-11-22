@@ -1,0 +1,8 @@
+{
+  "installer": "TARS-UPDATE-3.9.13.run",
+  "size": 7830952,
+  "sha256": "4e51c27f593ac315dcd3c834a2c4cba43811c1792846b38fec757d07e786072c",
+  "payload_sha256": "abeb4fe00b1764ec196507c6d8cb1c5d272b99a3340da628493e9e943c20bbc8",
+  "payload_files": 343,
+  "source_files": 341
+}
